@@ -6,13 +6,13 @@
 
 `Droop` rule implementations include generic, parameterized Meek and Weighted Inclusive Gregory Method (WIGM) rules as well as rules that conform to specific publicly defined specifications.
 
-* **meek-prf** is an implementation of the PR Foundation's Reference Meek Rule.
-* **wigm-prf** is an implementation of the PR Foundation's Reference WIGM Rule.
+* **meek-prf** is an implementation of the PR Foundation's [Reference Meek Rule](http://prfound.org/resources/reference/reference-meek-rule/).
+* **wigm-prf** is an implementation of the PR Foundation's [Reference WIGM Rule](http://prfound.org/resources/reference/reference-wigm-rule/).
 * **meek** is a generic implementation of Meek's method, with an option for the Warren variant.
 * **wigm** is a generic implementation of the Weighted Inclusive Gregory Method.
 * **mpls** is the Minneapolis STV rule, a WIGM variant optimized for hand counting.
-* **scotland** is the Scottish STV rule, a WIGM variant.
-* **qpq** is an implementation of the Quota Preferential by Quotient rule (not actually STV, but similar in that it uses ordinal ranking and satisfies the Droop proportionality criterion).
+* **scotland** is the [Scottish STV rule](http://www.opsi.gov.uk/legislation/scotland/ssi2007/pdf/ssi_20070042_en.pdf), a WIGM variant.
+* **qpq** is an implementation of the [Quota Preferential by Quotient](http://www.votingmatters.org.uk/ISSUE17/I17P1.PDF) rule (not actually STV, but similar in that it uses ordinal ranking and satisfies the Droop proportionality criterion).
 
 The generic rules can be used for ad hoc implementations (or approximations) of other rules by creating simple command-line scripts. `Droop` includes two such scripts.
 
