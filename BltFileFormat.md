@@ -54,3 +54,4 @@ I have in mind several possible extensions to the blt format, and welcome feedba
 1. `[include...]`: include an additional ballot file. This option is used when multiple ballot files are collected, for example at independent polling stations. A master file might have no ballot lines at all, but simply a list of [include] options, along with the candidate list, title, etc.
 1. A means of including digital signatures, and standardization of HMAC or other authentication.
 1. Provision for amending an election file in a supplementary file, keeping original authentication and signatures intact.
+1. Different rules could support sets of options. For example, Minneapolis requires special handling for [undeclared, but other rules may not.
