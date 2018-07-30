@@ -32,6 +32,8 @@ Hill supports equality of preference by parenthesizing a set of rankings.
 1. `[nick...]`: a list of candidate nicknames (initials or short names) to be used on ballot lines instead of numeric candidate indexes, the intent being to make manual ballot entry or auditing easier and less error-prone.
 1. `[tie ...]`: a list of candidate IDs or nicknames specifying a predetermined tiebreaking order
 1. `[droop ...]`: a list of Droop-specific options, as on the droop cli command line, for example `[droop rule=meek precision=8]`.
+1. `[withdrawn...]`: a list of candidate indexes or nicknames to be treated as withdrawn. Equivalent to the minus-sign syntax in the standard blt format.
+1. `[undeclared...]`: a list of candidate indexes or nicknames to be treated as undeclared write-in candidates. Used by rules (such as Minneapolis RCV) that require special treatment of such candidates.
 
 `Droop` will eventually support:
 
@@ -48,8 +50,6 @@ I have in mind several possible extensions to the blt format, and welcome feedba
 1. `[order...]`: A list of candidate indexes or nicknames indicating the order of candidates on the original ballot paper. In this case, each ballot line is a list of the rank numbers that the voter wrote on a ballot paper, from top to bottom, using '-' to denote a skipped candidate.
 1. `[lines]`: The original blt format treats end-of-line as undifferentiated white space; this is why each ballot ends with an end-of-ballot indicator, '0'. This option would indicate a line-oriented ballot file in which the end of a ballot is implicitly the end of its line, and the terminating '0' is omitted.
 1. `[one]`: This option says that there is exactly one ballot per line, and the initial ballot-count token is omitted.
-1. `[withdrawn...]`: a list of candidate indexes or nicknames to be treated as withdrawn. Equivalent to the minus-sign syntax in the current blt format.
-1. `[undeclared...]`: a list of candidate indexes or nicknames to be treated as undeclared write-in candidates. Intended for rules (such as Minneapolis RCV) that require special treatment of such candidates.
 1. `[elected...]`: a list of candidates to be treated as initially elected, for use in STV count-backs. Equivalent to the plus-sign convention mentioned above.
 1. `[include...]`: include an additional ballot file. This option is used when multiple ballot files are collected, for example at independent polling stations. A master file might have no ballot lines at all, but simply a list of [include] options, along with the candidate list, title, etc.
 1. A means of including digital signatures, and standardization of HMAC or other authentication.
